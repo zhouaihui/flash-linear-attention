@@ -1,0 +1,37 @@
+benchmarks/cp/benchmark_head_exchange.py
+  s_f362366d54d539::t_d16c9d440e8a30 1-185
+fla/ops/cp/README.md
+  s_f362366d54d539::t_7c3c01d75ae90f 29-49,197
+fla/ops/cp/chunk_delta_h.py
+  s_f362366d54d539::t_8f6326525b2e6e 10,19,27-69,169-179,298-308
+fla/ops/cp/chunk_merge.py
+  s_f362366d54d539::t_7b899ca7107d06 259-324
+fla/ops/cp/context.py
+  s_f362366d54d539::t_c8e81deb08849c 10,71-73,121,126-127,189-190,225,236-248,304-305,325-328,341
+tests/cp/test_context.py
+  s_f362366d54d539::t_1268ff0c23a444 61-72
+tests/cp/test_gdn.py
+  s_f362366d54d539::t_292f732430e61a 18,33,105,192-204
+tests/cp/test_kda.py
+  s_f362366d54d539::t_803711a5f7f3e5 29,253,296,404-430
+tests/cp/test_state.py
+  s_f362366d54d539::t_3b84c5b304eb7a 16,157-192
+tests/cp/utils.py
+  s_f362366d54d539::t_eb5bfb5d519b5d 15,41-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "533f99a547d601b2902339ac4bf27ac435e3b460",
+  "prompts": {},
+  "sessions": {
+    "s_f362366d54d539": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c575-7472-7670-8258-e32e63bc749c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  }
+}
