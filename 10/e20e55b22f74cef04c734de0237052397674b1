@@ -1,0 +1,24 @@
+tests/cp/test_gdn.py
+  s_f362366d54d539::t_d2da892cc73f84 14,104-111
+fla/ops/cp/chunk_merge.py
+  s_f362366d54d539::t_d2da892cc73f84 16-21,82,263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "10e20e55b22f74cef04c734de0237052397674b1",
+  "prompts": {},
+  "sessions": {
+    "s_f362366d54d539": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c575-7472-7670-8258-e32e63bc749c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhouaihui <albert.zah@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d2da892cc73f84": 15
+  }
+}
